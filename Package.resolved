@@ -1,5 +1,5 @@
 {
-  "originHash" : "860957af8167fe74bfd7989bd9b87c917032dfa1cf5caaf8699fe71e0befd92e",
+  "originHash" : "95c44b13ab90a5e5f89b5a79b4da18aabe0b428922400396bde8780addde010d",
   "pins" : [
     {
       "identity" : "ios-ble-library",
@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MOKO-iOS-Base-Library/MKLoRaSwiftCommonModule.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "14bb34a4497f622652eb357128d3cf3f36a131dc"
+        "revision" : "990e058673f2807daaa4baf6a23a218cac02e9a7",
+        "version" : "1.0.0"
       }
     },
     {
